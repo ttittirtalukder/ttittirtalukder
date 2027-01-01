@@ -1,39 +1,29 @@
-## Hi there 👋
+# Hi, I'm Titir 👋
 
-I'm **Titir**, a Graduate student in **Applied Artificial Intelligence** at Stevens Institute of Technology. I am building a career at the intersection of **Robotics, AI Infrastructure, and Human-Centered Design**—focusing on technology that directly impacts human lives.
+I build computer vision and machine learning systems that help people. I recently finished my M.S. in Applied Artificial Intelligence at Stevens Institute of Technology, and I'm looking for AI/ML and robotics roles.
 
-## 🧪 Projects
-* **AI Infrastructure Siting (Stevens Institute of Technology — 2026):** Currently co-authoring "Mapping the Future of Artificial Intelligence Infrastructure: A Machine Learning Approach to Locating Data Centers".
+## Things I've built
 
-## 🎓 Education
-**Stevens Institute of Technology | M.S. in Applied Artificial Intelligence**
-<details>
-  <summary><strong>Technical Courses: In Progress (Spring 2026)</strong></summary>
+- [FireScope](https://github.com/ttittirtalukder/FireScope): rates how dangerous an indoor fire is from camera video, and missed 8.5% of emergencies versus 25.4% for a flame-size baseline
+- [REVIVE](https://github.com/GUSKE-LIAM/CPE645-REVIVE): restores old black-and-white photos by repairing only what's damaged (team lead, team of 3)
+- [Playdate Matcher](https://github.com/ttittirtalukder/playdate-matcher): matches pets for playdates by behavior, size, age and health (team of 2)
+- [Data Center Siting](https://github.com/tech-cosmos/ai-data-centers): ranks 84k+ US census tracts as sites for AI data centers (team of 4)
 
-* **AAI 628**: Data Acquisition: Deep Learning
-* **AAI 646**: Pattern Recognition & Classification
-* **CS 810**: Special Topics in Computer Science
-* **EMT 696**: Applied Artificial Intelligence Elective
-</details>
+## Research
 
-<details>
-  <summary><strong>Technical Courses: Completed (Fall 2025)</strong></summary>
+- FireScope: Context-Aware Real-Time Fire Severity Estimation from Indoor Camera Video (project report, advised by Prof. Hong Man)
+- Mapping the Future of Artificial Intelligence Infrastructure: A Machine Learning Approach to Locating Data Centers (co-author, in progress)
 
-* **AAI 627**: Data Acquisition, Modeling, and Analysis
-* **AAI 551**: Engineering Programming: Python
-* **EE 605**: Probability & Stochastic Processes
-</details>
+## Tools I use
 
-**MVJ College of Engineering (VTU) | B.E. in Data Science (Computer Science Engineering)**
-<details>
-  <summary><strong>Undergraduate Highlights</strong></summary>
+- **Languages:** Python, Java, SQL
+- **ML and vision:** PyTorch, TensorFlow, scikit-learn, YOLOv8, OpenCV, ONNX Runtime
+- **Apps and data:** Flask, Dash, Pandas, SQLite, Pytest, Git
 
-* Focused on foundational Data Science and Computer Science Engineering principles.
-</details>
+## Interests
 
-## 🚀 Technical Skills
-* **Languages & Tools:** Python, Java, Deep Learning (PyTorch), Git.
-* **Specializations:** Predictive Algorithms, Pattern Recognition, AI/ML.
+- Computer vision for home safety
+- Robotics and AI on small edge devices
+- Human-centered design
 
----
-📫 Reach me via **[LinkedIn](https://www.linkedin.com/in/titir-talukder-721610224/)** or **[Email](mailto:talukdertitir@gmail.com)**!
+Reach me on [LinkedIn](https://www.linkedin.com/in/titir-talukder/) or by [email](mailto:talukdertitir@gmail.com).
