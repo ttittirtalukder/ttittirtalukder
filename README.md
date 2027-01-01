@@ -16,7 +16,7 @@ I build computer vision and machine learning systems that help people. I recentl
 
 ## Tools I use
 
-- **Languages:** Python, Java, SQL
+- **Languages:** Python, SQL
 - **ML and vision:** PyTorch, TensorFlow, scikit-learn, YOLOv8, OpenCV, ONNX Runtime
 - **Apps and data:** Flask, Dash, Pandas, SQLite, Pytest, Git
 
